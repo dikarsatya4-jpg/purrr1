@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="id">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#713b50"><meta name="description" content="Sebuah kejutan ulang tahun untuk Purnama."><title>Selamat Ulang Tahun, Purnama Sayang</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="petals" aria-hidden="true"></div>
+<div class="opening" id="opening">
+  <div class="opening-frame" aria-hidden="true"></div><img class="orn opening-rose left" src="assets/bouquet.webp" alt=""><img class="orn opening-rose right" src="assets/bouquet.webp" alt=""><div class="opening-inner">
+    <p class="eyebrow">Cinta yang selalu tumbuh</p>
+    <h1>Khusus untuk kita, <em>Purnama.</em></h1>
+    <div class="envelope-wrap" aria-hidden="true"><div class="envelope"><div class="back"></div><div class="letter"><span>♡</span><small>Selamat ulang tahun</small><em>Purnama</em></div><div class="pocket"></div><div class="flap"></div><div class="seal"><span>♡</span></div></div></div>
+    <p class="opening-note">Untuk Purnama, yang bikin hidupku lebih indah.</p>
+    <button class="primary" id="openBtn">Bukaki suratnya <span>♡</span></button>
+    <p class="subnote">Penuh cinta, khusus untuk kita.</p>
+  </div>
+  
+</div>
+<audio id="music" preload="metadata" loop src="assets/music.mp3"></audio>
+<main id="story" inert>
+  <header class="top"><a href="#birthday" class="wordmark">Kesayanganku<span>♡</span></a><nav><a href="#memories">Kenangan</a><a href="#letter">Surat</a><a href="#wish">Berdoa dulu</a><a href="#gift">Kado</a></nav><button id="soundBtn" class="sound" aria-label="Matikan musik" aria-pressed="true">♫</button></header>
+  <section class="hero" id="birthday"><div class="hero-border" aria-hidden="true"></div><img class="orn hero-rose" src="assets/bouquet.webp" alt="">
+    <div class="hero-copy reveal"><p class="eyebrow">Hari spesialta ini</p><h2>Selamat ulang tahun,<br><em>Purnama.</em></h2><span class="birth-date">23 Tahun</span><p>Dari banyaknya hal indah di dunia ini, ketemu sama kita itu salah satu hadiah terbaik dalam hidupku.</p><a href="#memories" class="primary">Lihatki cerita kita <span>♡</span></a></div>
+    <div class="portrait reveal"><div class="portrait-frame"><img src="assets/portrait.jpg" alt="Foto Purnama"><div class="portrait-fallback">♡</div></div><div class="portrait-tag"><span>Untuk kita, selalu.</span><em>Perempuan kesayanganku</em></div></div>
+  </section>
+  <section id="memories" class="memories">
+    <img class="orn memory-rose" src="assets/bouquet.webp" alt=""><div class="section-title reveal"><p class="eyebrow">Sepenggal cerita kita</p><h2>Kenangan <em>kita.</em></h2><p>Hal sederhana pun jadi istimewa kalau ada kita.</p></div>
+    <div class="photo-grid reveal">
+      <button class="polaroid" data-photo="assets/memory1.jpg" data-caption="Senang sekalika jalan sama kita."><div><img src="assets/memory1.jpg" alt="Foto kita jalan bersama"><span>♡</span></div><em>Momen kecil kita</em></button>
+      <button class="polaroid" data-photo="assets/memory2.jpg" data-caption="Senyumta itu yang paling kusuka."><div><img src="assets/memory2.jpg" alt="Foto kita di jembatan"><span>♡</span></div><em>Senyum kesukaanku</em></button>
+      <button class="polaroid" data-photo="assets/memory3.jpg" data-caption="Semoga banyak lagi hari yang bisa kita lalui sama-sama."><div><img src="assets/memory3.jpg" alt="Foto kita menghadap laut"><span>♡</span></div><em>Mauka terus sama kita</em></button>
+    </div>
+  </section>
+  <section id="letter" class="letter-section">
+    <div class="letter-paper reveal"><img class="orn paper-rose" src="assets/bouquet.webp" alt=""><div class="paper-corner">♡</div><p class="eyebrow">Dari lubuk hatiku</p><h2>Untuk <em>Purnama.</em></h2><div class="letter-body" id="typed" aria-live="off"></div><button class="text-button" id="readAll">Bacaki semua suratnya</button><div class="signature">Dengan sepenuh hati,<br><em class="signature-name">Dikarrr</em> <span class="signature-heart" aria-hidden="true">♡</span></div></div>
+  </section>
+  <section id="wish" class="wish">
+    <div class="section-title reveal"><p class="eyebrow">Momen spesialta</p><h2>Berdoaki <em>dulu.</em></h2><p>Pejamki mata, berdoaki dulu, baru tiup lilinnya, nah.</p></div>
+    <div class="cake-scene reveal" aria-hidden="true"><div class="cake-glow"></div><img class="cake-photo" src="assets/cake.webp" alt=""><div class="candles"><i><b></b></i><i><b></b></i><i><b></b></i></div></div>
+    <div class="wish-actions"><button class="primary" id="blow">Tiupki lilinnya ✨</button><button class="secondary" id="mic">Pakai mikrofon</button></div><p id="wishStatus" role="status">Semoga terkabul semua doa baikta.</p>
+  </section>
+  <section class="gift-section" id="gift">
+    <div class="gift-frame" aria-hidden="true"></div>
+    <img class="orn gift-rose gift-rose-left" src="assets/bouquet.webp" alt="">
+    <img class="orn gift-rose gift-rose-right" src="assets/bouquet.webp" alt="">
+    <div class="gift-content reveal">
+      <p class="eyebrow">Kejutan kecil untuk kita</p>
+      <h2>Kado untuk <em>Purnama.</em></h2>
+      <p>Ada kado spesial yang kusiapkan untuk kita.</p>
+      <button class="gift-link gift-first" type="button" id="firstGift" aria-controls="giftMessage" aria-expanded="false">
+        <span class="gift-stage"><img class="gift-photo" src="assets/gift-meeting.webp" alt="Kotak kado spesial berwarna krem dengan pita merah muda"></span>
+        <span class="primary gift-button">Bukaki kadonya <span aria-hidden="true">♡</span></span>
+      </button>
+      <p class="gift-hint" id="firstGiftHint">Pencetki kadonya, nah.</p>
+      <div class="gift-message" id="giftMessage" role="status" hidden>
+        <span aria-hidden="true">♡</span>
+        <p>Hihuuu! ketemu pki, wkwkwk</p>
+      </div>
+    </div>
+  </section>
+  <section class="ending" id="ending"><div class="ending-border" aria-hidden="true"></div><img class="orn ending-rose" src="assets/bouquet.webp" alt=""><div class="reveal"><div class="heart-symbol">♡</div><p class="eyebrow">Hari ini, besok, dan seterusnya.</p><h2>Semoga bahagia<br><em>selalu ki, sayang.</em></h2><p>Terima kasih sudah jadi diri sendiri. Selamat ulang tahun, Purnama sayang. ♡</p><button class="secondary" id="celebrate">Ada kejutan lagi ✨</button>
+      <div class="final-gift" id="finalGift">
+        <p class="eyebrow">Kejutan terakhir</p>
+        <h3>Hadiah terakhir <em>untuk kita.</em></h3>
+        <a class="gift-link final-gift-link" href="https://onevow.id" target="_blank" rel="noopener noreferrer" aria-label="Bukaki hadiah terakhir untuk Purnama di onevow.id (tab baru)">
+          <span class="gift-stage"><img class="gift-photo" src="assets/gift.webp" alt="Kotak kado ulang tahun merah muda dengan pita satin"></span>
+          <span class="primary gift-button">Bukaki kadonya <span aria-hidden="true">♡</span></span>
+        </a>
+        <a class="whatsapp-thanks" href="https://wa.me/6281342561909?text=Terima%20kasih%20banyak%2C%20Dikarrr%20sayang%21%20%E2%99%A1" target="_blank" rel="noopener noreferrer">Chatka di WhatsApp, nah. Bilang terima kasih ♡ <span aria-hidden="true">♡</span></a>
+      </div>
+      <button class="text-button" id="replay">Bukaki lagi suratnya dari awal</button></div></section>
+  <footer>Dibuat penuh cinta, Dikarrr ♡</footer>
+</main>
+<dialog id="lightbox"><button class="close" aria-label="Tutup foto">×</button><img alt="Kenangan diperbesar"><p></p></dialog>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<script src="script.js"></script>
+</body></html>
